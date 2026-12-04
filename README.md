@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 # Linux SSH Brute Force Detection
 
 ## Project Overview
@@ -73,6 +71,5 @@ Default detection threshold: 5 failed attempts.
 ## Disclaimer
 This project uses synthetic authentication logs
 for educational and defensive security purposes.
-=======
 # SSH-Brute-Force-Detection
 >>>>>>> f2599865edd582c560895fca4a13f5a984f2029f
